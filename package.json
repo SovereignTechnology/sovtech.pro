@@ -1,7 +1,9 @@
 {
   "name": "sovtech-www",
   "private": true,
+  "type": "module",
   "scripts": {
+    "test": "node --test test/*.test.mjs",
     "dev": "wrangler dev --ip 0.0.0.0 --port 3000",
     "predeploy": "[ \"$(git branch --show-current)\" = main ] && [ -z \"$(git status --porcelain)\" ] || { echo 'deploy only from a clean main checkout' >&2; exit 1; }",
     "deploy": "wrangler deploy",

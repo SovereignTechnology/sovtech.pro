@@ -3,32 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <title>Cam · Sovereign Technology — Nostr y Bitcoin, El Salvador</title>
-  <meta name="description" content="Soy Cam, operador de IA en El Salvador. Monto agentes OpenClaw, IA privada, servidores y pagos con Bitcoin, y hago apps libres con Nostr.">
+  <meta name="color-scheme" content="dark">
+  <title>Seguridad para negocios pequeños · Sovereign Technology</title>
+  <meta name="description" content="Soy Cam, en El Salvador. Reviso sitios web, servidores, redes y apps de negocios pequeños, a mano y con IA, y puedo arreglar lo que encuentre.">
   <meta name="author" content="Cam">
-  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#060f19">
   <link rel="canonical" href="https://www.sovtech.pro/es/">
   <link rel="alternate" hreflang="en" href="https://www.sovtech.pro/">
   <link rel="alternate" hreflang="es" href="https://www.sovtech.pro/es/">
   <link rel="alternate" hreflang="x-default" href="https://www.sovtech.pro/">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="preload" href="/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/shell.css">
+  <script src="/shell.js"></script>
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.sovtech.pro/es/">
   <meta property="og:site_name" content="Sovereign Technology">
   <meta property="og:locale" content="es_SV">
   <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:title" content="Cam · Sovereign Technology">
-  <meta property="og:description" content="Soy Cam, operador de IA en El Salvador. Monto agentes OpenClaw, IA privada, servidores y pagos con Bitcoin, y hago apps libres con Nostr.">
+  <meta property="og:title" content="Revisiones de seguridad para negocios pequeños">
+  <meta property="og:description" content="Soy Cam, en El Salvador. Reviso sitios web, servidores, redes y apps de negocios pequeños, a mano y con IA, y puedo arreglar lo que encuentre.">
   <meta property="og:image" content="https://www.sovtech.pro/share.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Foto de Cam junto a la marca Sovereign Technology y las palabras Nostr, Bitcoin, El Salvador">
+  <meta property="og:image:alt" content="Un pasillo oscuro con una puerta abierta de donde sale luz cálida, y las palabras en inglés: Find the holes in your website before someone else does.">
   <meta name="twitter:card" content="summary_large_image">
 
   <script type="application/ld+json">
@@ -53,17 +55,14 @@
         }
       },
       {
-        "@type": "ProfilePage",
+        "@type": "WebPage",
         "@id": "https://www.sovtech.pro/es/#page",
         "url": "https://www.sovtech.pro/es/",
-        "name": "Cam · Sovereign Technology — Nostr y Bitcoin, El Salvador",
-        "description": "Soy Cam, operador de IA en El Salvador. Monto agentes OpenClaw, IA privada, servidores y pagos con Bitcoin, y hago apps libres con Nostr.",
+        "name": "Seguridad para negocios pequeños · Sovereign Technology",
+        "description": "Soy Cam, en El Salvador. Reviso sitios web, servidores, redes y apps de negocios pequeños, a mano y con IA, y puedo arreglar lo que encuentre.",
         "inLanguage": "es",
         "isPartOf": {
           "@id": "https://www.sovtech.pro/#website"
-        },
-        "mainEntity": {
-          "@id": "https://www.sovtech.pro/#cam"
         },
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -71,7 +70,10 @@
           "width": 1200,
           "height": 630
         },
-        "dateModified": "2026-12-01"
+        "dateModified": "2026-12-29",
+        "about": {
+          "@id": "https://www.sovtech.pro/#cam"
+        }
       },
       {
         "@type": "Person",
@@ -91,6 +93,11 @@
           "name": "El Salvador"
         },
         "knowsAbout": [
+          "Seguridad de sitios web",
+          "Pruebas de seguridad",
+          "Endurecimiento de servidores",
+          "Seguridad de redes",
+          "Pruebas de aplicaciones web",
           "Nostr",
           "Bitcoin",
           "Lightning Network",
@@ -149,72 +156,10 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Agentes de IA con OpenClaw",
-              "description": "Agentes OpenClaw que hacen trabajo real para tu equipo, conectados a las apps de chat y las herramientas que ya usás, con los datos privados en modelos privados, y mantenidos funcionando después."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "IA privada",
-              "description": "Una caja de IA local para oficinas cuyos datos no pueden salir del edificio, o modelos abiertos alojados para vos."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Servidores y autoalojamiento",
-              "description": "Servidores Linux y VPS donde vos tenés el root; correo, sincronización de archivos, contraseñas y VPN; migrar de Google y iCloud a Nextcloud e Immich; respaldos probados."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Bitcoin y Lightning",
-              "description": "Nodos, Lightning, cobros y punto de venta con BTCPay Server, almacenamiento en frío, planes de herencia con multifirma y respaldos de nodos Lightning."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Seguridad",
-              "description": "Pruebas de seguridad de aplicaciones web y APIs, revisiones de seguridad y endurecimiento, y teléfonos con GrapheneOS."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Redes y casas inteligentes",
-              "description": "Wi-Fi y cableado, firewalls y filtrado de DNS, Home Assistant y cámaras privadas que graban localmente."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Sistemas para empresas",
-              "description": "ERPNext con facturación electrónica de El Salvador (DTE), GLPI para el inventario de equipos y Nextcloud para trabajar en equipo."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Sitios web y software",
-              "description": "Sitios y apps de código abierto donde el código, el contenido y el hosting son tuyos; software a la medida en Python, JavaScript, Go y Rust; analítica y publicidad que respetan la privacidad."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Soporte de TI",
-              "description": "Estaciones de trabajo Linux administradas, ayuda remota y en sitio, configuración e imagen de dispositivos, consejos de hardware, un plan de CTO de la familia y talleres."
+              "@id": "https://www.sovtech.pro/security/#service",
+              "name": "Revisiones de seguridad",
+              "url": "https://www.sovtech.pro/es/seguridad/",
+              "description": "Revisiones de sitios web, servidores, redes y apps, con cada hallazgo comprobado a mano y un informe claro. Arreglos, puesta en línea y contratos anuales a pedido."
             }
           }
         ]
@@ -223,308 +168,160 @@
   }
   </script>
 </head>
-<body>
+<body class="shell">
 <header class="masthead">
-  <a class="brand" href="/es/">
-    <picture>
-      <source srcset="/logo/sovereign-technology-dark.svg" media="(prefers-color-scheme: dark)">
-      <img src="/logo/sovereign-technology.svg" width="190" height="22" alt="Sovereign Technology">
-    </picture>
-  </a>
-  <nav class="lang" aria-label="Idioma">
-    <a href="/?lang=en" hreflang="en" lang="en">English</a> · <span aria-current="page">Español</span>
-  </nav>
+  <a class="brand" href="/es/"><img src="/logo/sovereign-technology-dark.svg" width="190" height="22" alt="Sovereign Technology"></a>
+  <p class="sections"><a href="/es/seguridad/#pedir">Pedí tu revisión</a></p>
+  <nav class="lang" aria-label="Idioma"><a href="/?lang=en" hreflang="en" lang="en" aria-label="English">EN</a> · <span aria-current="page">ES</span></nav>
+  <button class="menu-open" type="button" aria-expanded="false" aria-controls="menu" hidden>Menú</button>
 </header>
+
 <main>
-
-  <header class="intro">
-    <img src="/cam.jpg" width="160" height="160" alt="Cam sonriendo frente a una pared de hojas verdes grandes">
-    <div>
-      <h1>Cam</h1>
-      <p class="tagline"><span class="nowrap">Operador de IA</span> · <span class="nowrap">Sovereign Technology</span> · <span class="nowrap">El Salvador</span></p>
+  <section class="film" aria-label="Qué hago" data-old="cosas-mas-pequenas servidores-propios como-llegue-aqui trabajemos-juntos por-que-yo" data-work="/es/trabajo/">
+    <div class="reel reel-doors">
+      <video muted playsinline disablepictureinpicture preload="none" width="1280" height="720" poster="/film/doors.jpg" tabindex="-1" aria-hidden="true"><source src="/film/doors.mp4" type="video/mp4"></video>
+      <div class="shade"></div>
+      <div class="say">
+        <h1 class="statement">Encontrá los huecos de tu sitio <em>antes que alguien más.</em></h1>
+        <a class="go mono" href="/es/seguridad/">Revisiones de seguridad</a>
+      </div>
     </div>
-  </header>
+    <div class="reel reel-racks">
+      <video muted playsinline disablepictureinpicture preload="none" width="1280" height="720" poster="/film/racks.jpg" tabindex="-1" aria-hidden="true"><source src="/film/racks.mp4" type="video/mp4"></video>
+      <div class="shade"></div>
+      <div class="say">
+        <p class="statement">Mi propio nodo y explorador de Bitcoin, <em>abierto para todos.</em></p>
+        <a class="go mono" href="https://space.sovtech.pro" rel="noopener noreferrer">space.sovtech.pro</a>
+      </div>
+    </div>
+    <div class="reel reel-app">
+      <video muted playsinline disablepictureinpicture preload="none" width="1280" height="720" poster="/film/app.jpg" tabindex="-1" aria-hidden="true"><source src="/film/app.mp4" type="video/mp4"></video>
+      <div class="shade"></div>
+      <div class="say">
+        <p class="statement">Video que les paga <em>a quienes lo comparten.</em></p>
+        <a class="go mono" href="/es/trabajo/#nutflix">Nutflix, preliminar</a>
+      </div>
+    </div>
+    <div class="reel reel-wall">
+      <video muted playsinline disablepictureinpicture preload="none" width="1280" height="720" poster="/film/wall.jpg" tabindex="-1" aria-hidden="true"><source src="/film/wall.mp4" type="video/mp4"></video>
+      <div class="shade"></div>
+      <div class="say">
+        <p class="statement">Arreglo fallas en código abierto <em>que usa otra gente.</em></p>
+        <a class="go mono" href="/es/trabajo/#por-que-yo">Arreglos que ya integraron</a>
+      </div>
+    </div>
+    <div class="reel reel-city">
+      <video muted playsinline disablepictureinpicture preload="none" width="1280" height="720" poster="/film/city.jpg" tabindex="-1" aria-hidden="true"><source src="/film/city.mp4" type="video/mp4"></video>
+      <div class="shade"></div>
+      <div class="say">
+        <p class="statement">Repetidores de radio que ganan sats <em>por pasar tu mensaje.</em></p>
+        <a class="go mono" href="/es/trabajo/#hopsats">hopsats, un prototipo</a>
+      </div>
+    </div>
+    <a class="cue mono" href="#revisiones">Bajá <i aria-hidden="true">↓</i> <span class="to">01 Revisiones</span></a>
+    <div class="lines" data-show="Mostrar la frase %"><button class="hold" type="button" data-pause="Pausar la película" data-play="Reproducir la película"></button></div>
+  </section>
 
-  <p>Hola, soy Cam. Crecí en Florida y ahora vivo en El Salvador con mi familia. Hago software
-  de código abierto, sobre todo en Nostr y Bitcoin, y corro mis propios servidores en vez de alquilar
-  los de alguien más. También soy operador de IA: monto
-  <a href="#trabajemos-juntos">agentes OpenClaw e IA privada</a> para empresas y los mantengo
-  funcionando. Sovereign Technology es la empresa bajo la que hago todo esto.</p>
+  <div class="world">
+    <div class="tilt"><div class="space">
+      <div class="motes" aria-hidden="true"></div>
 
-  <h2 id="proyectos">En qué estoy trabajando</h2>
+      <section class="screen" id="revisiones" aria-label="Revisiones">
+        <div class="in"><div class="fit two">
+          <div>
+            <p class="eyebrow rise"><b>01</b> Revisiones</p>
+            <h2 class="big rise">Busco los huecos por donde alguien podría entrar, <em>y compruebo cada uno a mano.</em></h2>
+            <ul class="kinds">
+              <li class="rise"><b>Sitios web</b> <span>Programas viejos con fallas conocidas, páginas de administración que cualquiera puede abrir, formularios que muestran más de la cuenta.</span></li>
+              <li class="rise"><b>Servidores y redes</b> <span>Puertas abiertas a internet, programas sin actualizar, cifrado débil. También la red de tu oficina, si lo acordamos.</span></li>
+              <li class="rise"><b>Apps</b> <span>Apps web, apps de teléfono y la API que tienen detrás: inicios de sesión, pagos y quién puede ver los datos de quién. Con cuentas de prueba, nunca la tuya.</span></li>
+            </ul>
+          </div>
+          <div class="plate rise">
+            <canvas role="img" aria-label="Un dibujo de un sitio web, un servidor y una app como tres líneas de puntos. Pasa una línea de luz y encuentra un hueco en cada uno. Una segunda pasada los cierra." data-words='{"lanes":["sitio","servidor","app"],"holes":[{"at":5,"name":"plugin viejo"},{"at":3,"name":"puerto abierto"},{"at":6,"name":"clave débil"}],"fixed":"arreglado"}'></canvas>
+            <p class="fine">No pruebo nada sin el permiso por escrito del dueño.</p>
+            <p class="actions"><a class="button" href="/es/seguridad/#pedir">Pedí tu revisión</a> <a href="/es/seguridad/">Cómo funciona, y lo que no puedo prometer</a></p>
+          </div>
+        </div></div>
+      </section>
 
-  <h3>Nutflix y NFX <span class="status">preliminar</span></h3>
-  <p>Video peer-to-peer donde quienes comparten un video cobran a quienes lo están viendo.</p>
-  <details class="more">
-    <summary><span class="when-closed">Leer más</span><span class="when-open">Leer menos</span><span class="vh"> sobre Nutflix y NFX</span></summary>
-    <p>Los videos se anuncian en Nostr, se transmiten desde las computadoras de otros espectadores y
-    se pagan pedacito a pedacito con ecash de Cashu. El creador pone el precio, y vos lo ves antes de
-    darle play.</p>
-    <p>Hay dos versiones. Nutflix es la app de escritorio. La versión 0.1.4 para Linux salió a
-    finales de noviembre: ya podés crear tu llave en la misma app, y el reproductor te puede mostrar
-    de dónde viene cada video. Sigue siendo una demo, no algo para confiarle dinero de verdad. NFX es
-    la especificación abierta más una versión en Rust hecha sobre iroh. También se estrenó en
-    noviembre, por ahora solo con video gratis: los pagos todavía no están conectados. La app de
-    escritorio también reproduce los videos de NFX, y los intercambia directamente con navegadores
-    web.</p>
-    <p>Ahora también hay un cliente web, en
-    <a href="https://web.nutflix.xyz" rel="noopener noreferrer">web.nutflix.xyz</a>: los videos de NFX
-    se ven en un navegador común, sin instalar nada. El navegador puede traer los pedacitos
-    directamente de otros espectadores y de quienes comparten el video, por WebRTC, y revisa cada uno
-    antes de reproducirlo. Por ahora es una red de pruebas pequeña, con un video de prueba.</p>
-  </details>
-  <p class="links">
-    <a href="https://nutflix.xyz" rel="noopener noreferrer">nutflix.xyz</a> ·
-    <a href="https://github.com/SovereignTechnology/nutflix-pear" rel="noopener noreferrer">Nutflix de escritorio</a> ·
-    <a href="https://github.com/SovereignTechnology/nutflix" rel="noopener noreferrer">NFX</a> ·
-    <a href="https://gitworkshop.dev/npub1s0vtechh66tx7vrwdud8zfyheu9zca7swwfrzd4qu2a4f93mxs6qvn9adx/nfx" rel="noopener noreferrer">NFX en Nostr</a>
-  </p>
+      <section class="screen" id="arreglos" aria-label="Arreglos">
+        <div class="in"><div class="fit">
+          <p class="eyebrow rise"><b>02</b> Arreglos</p>
+          <h2 class="big wide rise">Vos elegís hasta dónde llego: <em>encontrarlo, arreglarlo o ponerlo en línea.</em></h2>
+          <ol class="steps">
+            <li class="find rise"><p class="n">1 · Revisión</p><h3>Lo encuentro</h3><p>Compruebo cada hallazgo a mano y te escribo un informe claro con lo que hay que arreglar primero. Incluye una llamada de 30 minutos y una segunda revisión.</p><p class="cost">Un sitio web y su servidor: desde $250 en El Salvador, desde $600 en otros países. Apps y redes: escribime.</p></li>
+            <li class="fix rise"><p class="n">2 · Revisión + arreglo</p><h3>Lo arreglo</h3><p>Escribo los arreglos, o los hago junto con quien maneja tu sitio. Después vuelvo a probar para mostrarte que el hueco quedó cerrado.</p><p class="cost">Un precio fijo, acordado después de la revisión y antes de tocar nada.</p></li>
+            <li class="live rise"><p class="n">3 · Arreglo + puesta en línea</p><h3>Lo pongo en línea</h3><p>Primero, un respaldo. Pruebo el arreglo en una copia, lo pongo en línea a la hora que elijás y reviso que todo siga funcionando. Si no, vuelve la versión anterior.</p><p class="cost">Se acuerda después de la revisión, por escrito.</p></li>
+          </ol>
+          <div class="contract rise">
+            <p><strong>Por contrato.</strong> Un acuerdo anual: una revisión cada mes que leo yo mismo, una nota corta en palabras claras y arreglos a una tarifa que fijamos desde el principio. Desde $120 al mes en El Salvador, desde $200 en otros países.</p>
+            <a class="button" href="/es/seguridad/#pedir">Pedí tu revisión</a>
+          </div>
+        </div></div>
+      </section>
 
-  <h3>bipnip <span class="status">en desarrollo</span></h3>
-  <p>Una red sobre Nostr para quienes corren nodos Lightning, donde pueden arrendarse canales entre
-  sí.</p>
-  <details class="more">
-    <summary><span class="when-closed">Leer más</span><span class="when-open">Leer menos</span><span class="vh"> sobre bipnip</span></summary>
-    <p>Es un fork de <a href="https://mostro.network" rel="noopener noreferrer">Mostro</a>, el
-    exchange peer-to-peer de Bitcoin que funciona sobre Nostr y Lightning, y conserva todo lo que
-    Mostro hace. Lo que agrega es para quienes operan nodos. Con un arrendamiento de canal, le pagás
-    a otro nodo para que te abra un canal, del tamaño y por el tiempo que acuerden. Tu nodo se queda
-    con la llave del pago hasta que él mismo ha revisado el canal, así que nadie puede cobrar sin
-    abrirlo. Un anillo es un grupo pequeño de operadores de nodos en el que cada uno le abre un canal
-    al siguiente. Y una llave de Nostr y un nodo Lightning pueden respaldarse entre sí con firmas que
-    cualquiera puede verificar.</p>
-    <p>Todavía está empezando. En una red de pruebas, un arrendamiento entero ya se completa de
-    principio a fin entre nodos LND reales, y al comprador se le devuelve el pago si el canal nunca
-    se abre. Los anillos ya funcionan también. Es compatible con LND y Core Lightning, y con LDK
-    Server para comprar arrendamientos y entrar a anillos, y el cliente web tiene una pestaña para
-    todo esto. Nada de esto está listo para dinero de verdad: en eso estoy trabajando ahora.</p>
-  </details>
-  <p class="links">
-    <a href="https://github.com/SovereignTechnology/bipnip" rel="noopener noreferrer">bipnip</a>
-  </p>
+      <section class="screen" id="proyectos" aria-label="Proyectos">
+        <div class="in"><div class="fit">
+          <p class="eyebrow rise"><b>03</b> Proyectos</p>
+          <h2 class="big wide rise">Arreglo código de otra gente, <em>y hago y corro el mío.</em></h2>
+          <div class="legend rise" role="group" aria-label="Mostrar un grupo"><button type="button" class="g-fixed" data-group="fixed" aria-pressed="false">Arreglado en código de otros</button><button type="button" class="g-built" data-group="built" aria-pressed="false">Hecho por mí</button><button type="button" class="g-run" data-group="run" aria-pressed="false">Corriendo ahora</button></div>
+          <div class="wall">
+            <a class="cell g-fixed" href="https://github.com/Start9Labs/mempool-startos/pull/101" rel="noopener noreferrer"><i aria-hidden="true">arreglo</i><b>Start9</b> <span>una fuga de contraseñas de nodos</span></a>
+            <a class="cell g-fixed" href="https://github.com/rbitcoin-org/rbitcoin/pull/1424" rel="noopener noreferrer"><i aria-hidden="true">arreglo</i><b>rbitcoin</b> <span>un nodo de Bitcoin en Rust</span></a>
+            <a class="cell g-fixed" href="https://github.com/lightningdevkit/ldk-server/pull/331" rel="noopener noreferrer"><i aria-hidden="true">arreglo</i><b>LDK Server</b> <span>un servidor Lightning</span></a>
+            <a class="cell g-fixed" href="https://github.com/joinmarket-ng/joinmarket-ng/pull/668" rel="noopener noreferrer"><i aria-hidden="true">arreglo</i><b>JoinMarket-NG</b> <span>privacidad en Bitcoin</span></a>
+            <a class="cell g-built" href="/es/trabajo/#hopsats"><i aria-hidden="true">hecho</i><b>hopsats</b> <span>repetidores de radio que ganan sats</span></a>
+            <a class="cell g-built" href="/es/trabajo/#hopcode"><i aria-hidden="true">hecho</i><b>hopcode</b> <span>programar con IA por radio LoRa</span></a>
+            <a class="cell g-built" href="/es/trabajo/#nutflix"><i aria-hidden="true">hecho</i><b>Nutflix</b> <span>video entre personas</span></a>
+            <a class="cell g-built" href="/es/trabajo/#bipnip"><i aria-hidden="true">hecho</i><b>bipnip</b> <span>nodos Lightning alquilan canales</span></a>
+            <a class="cell g-built" href="/es/trabajo/#vortex-ng"><i aria-hidden="true">hecho</i><b>vortex-ng</b> <span>coinjoins sobre Nostr</span></a>
+            <a class="cell g-built" href="/es/trabajo/#cosas-mas-pequenas"><i aria-hidden="true">hecho</i><b>nostr-swarm</b> <span>un relay sin centro</span></a>
+            <a class="cell g-built" href="/es/trabajo/#bies"><i aria-hidden="true">hecho</i><b>BIES</b> <span>Build in El Salvador</span></a>
+            <a class="cell g-built" href="/es/trabajo/#git-privado"><i aria-hidden="true">hecho</i><b>Git privado</b> <span>cifrado, sobre Nostr</span></a>
+            <a class="cell g-run" href="https://space.sovtech.pro" rel="noopener noreferrer"><i aria-hidden="true">en vivo</i><b>space.sovtech.pro</b> <span>mi explorador de Bitcoin</span></a>
+            <a class="cell g-run" href="https://git.sovtech.pro" rel="noopener noreferrer"><i aria-hidden="true">en vivo</i><b>git.sovtech.pro</b> <span>mi código, en Nostr</span></a>
+            <a class="cell g-run" href="/es/trabajo/#servidores-propios"><i aria-hidden="true">en vivo</i><b>Correo, archivos, claves</b> <span>alojados por mí</span></a>
+          </div>
+          <p class="more-work rise"><a href="/es/trabajo/">Todo, con sus historias</a></p>
+        </div></div>
+      </section>
 
-  <h3>vortex-ng <span class="status">en desarrollo</span></h3>
-  <p>El protocolo de coinjoin de JoinMarket sobre relays de Nostr, escrito en Rust, y más adelante
-  con apertura de canales Lightning.</p>
-  <details class="more">
-    <summary><span class="when-closed">Leer más</span><span class="when-open">Leer menos</span><span class="vh"> sobre vortex-ng</span></summary>
-    <p>Un coinjoin es una sola transacción de Bitcoin que varias personas arman juntas, así que
-    alguien que mira la cadena no puede saber qué monedas terminaron con quién.
-    <a href="https://github.com/JoinMarket-Org/joinmarket-clientserver" rel="noopener noreferrer">JoinMarket</a>
-    lleva años haciéndolo como un mercado abierto, sin un coordinador en el medio. <span class="nowrap">vortex-ng</span> sigue el
-    protocolo de JoinMarket, manda los mensajes por relays de Nostr y está escrito en Rust. Retoma
-    una idea de <a href="https://github.com/ln-vortex/ln-vortex" rel="noopener noreferrer">LnVortex</a>,
-    que ya está archivado: una salida del coinjoin puede fondear un canal Lightning nuevo, así que el
-    canal se abre directamente desde el coinjoin.</p>
-    <p>Apenas está empezando. En una red de pruebas ya se completan coinjoins enteros por Nostr y
-    Bitcoin Core los confirma, y <span class="nowrap">vortex-ng</span> y
-    <span class="nowrap">JoinMarket-NG</span> pueden participar en el mismo. Abrir canales desde ellos
-    todavía no está terminado. No ha sido auditado, y a propósito rechaza billeteras de la red
-    principal de Bitcoin.</p>
-  </details>
-  <p class="links">
-    <a href="https://github.com/SovereignTechnology/vortex-ng" rel="noopener noreferrer">vortex-ng</a>
-  </p>
-
-  <h3>Git privado sobre Nostr <span class="status">experimental</span></h3>
-  <p>Repositorios privados para git sobre Nostr que pueden estar en un servidor en el que no
-  confiás.</p>
-  <details class="more">
-    <summary><span class="when-closed">Leer más</span><span class="when-open">Leer menos</span><span class="vh"> sobre git privado sobre Nostr</span></summary>
-    <p>Git en Nostr ya te deja alojar código sin GitHub, pero todo lo que hay ahí es público.
-    <span class="nowrap">cord-git</span> cifra todo antes de subirlo y maneja las llaves, los miembros
-    y las invitaciones, así que el servidor solo guarda datos cifrados. La parte del servidor es
-    <span class="nowrap">grasp-p</span>, mi fork del servidor git ngit-grasp.</p>
-    <p>Mis proyectos de código abierto los publico en Nostr con
-    <a href="https://ngit.dev" rel="noopener noreferrer">ngit</a>, y cada uno tiene un espejo en GitHub.
-    Además corro <a href="https://git.sovtech.pro" rel="noopener noreferrer">git.sovtech.pro</a>, mi
-    versión de <a href="https://gitworkshop.dev" rel="noopener noreferrer">GitWorkshop</a>, el cliente
-    web para git sobre Nostr. La mantengo cerca de la versión original a propósito.</p>
-  </details>
-  <p class="links">
-    <a href="https://github.com/SovereignTechnology/cord-git" rel="noopener noreferrer">cord-git</a> ·
-    <a href="https://github.com/SovereignTechnology/grasp-p" rel="noopener noreferrer">grasp-p</a> ·
-    <a href="https://github.com/SovereignTechnology/sovtech-git" rel="noopener noreferrer">código de git.sovtech.pro</a>
-  </p>
-
-  <h3>BIES, Build in El Salvador <span class="status">activo</span></h3>
-  <p>Una app de Nostr para la comunidad de Build in El Salvador, en inglés y español.</p>
-  <details class="more">
-    <summary><span class="when-closed">Leer más</span><span class="when-open">Leer menos</span><span class="vh"> sobre BIES</span></summary>
-    <p>Tiene un feed, mensajes cifrados, un directorio de miembros, eventos, páginas de proyectos y
-    pagos con Lightning. Tu cuenta es tu propia llave de Nostr, así que se va con vos si algún día te
-    vas. nostrbook es la misma idea pero general, para cualquier comunidad.</p>
-  </details>
-  <p class="links">
-    <a href="https://app.buildinelsalvador.com" rel="noopener noreferrer">app.buildinelsalvador.com</a> ·
-    <a href="https://github.com/Build-in-El-Salvador/BIES-app" rel="noopener noreferrer">código de BIES</a> ·
-    <a href="https://github.com/SovereignTechnology/nostrbook-client" rel="noopener noreferrer">nostrbook</a>
-  </p>
-
-  <h2 id="cosas-mas-pequenas">Cosas más pequeñas</h2>
-  <ul class="fold">
-    <li>
-      <details>
-        <summary><strong>keytr</strong>: iniciá sesión en Nostr con una passkey.</summary>
-        <p>Tu llave se cifra con la passkey y se guarda en relays, así que cualquier dispositivo que
-        tenga la passkey puede iniciar tu sesión.</p>
-        <p class="links">
-          <a href="https://keytr.org" rel="noopener noreferrer">keytr.org</a> ·
-          <a href="https://github.com/SovereignTechnology/keytr" rel="noopener noreferrer">código</a>
-        </p>
-      </details>
-    </li>
-    <li>
-      <details>
-        <summary><strong>nbread</strong>: blogs en Nostr.</summary>
-        <p>Tus publicaciones van firmadas con tu llave, y nbread solo las muestra, rápido, en
-        tunombre.nbread.lol.</p>
-        <p class="links">
-          <a href="https://nbread.lol" rel="noopener noreferrer">nbread.lol</a> ·
-          <a href="https://github.com/SovereignTechnology/nbread" rel="noopener noreferrer">código</a>
-        </p>
-      </details>
-    </li>
-    <li>
-      <details>
-        <summary><strong>Nostreward</strong>: un sistema de recompensas hecho sobre Nostr.</summary>
-        <p>Repartís códigos para canjear con un producto, una promoción o lo que sea, y cuando alguien
-        canjea uno, el bot puede mandarle un zap, republicar su nota o darle acceso a un relay
-        privado.</p>
-        <p class="links">
-          <a href="https://github.com/SovereignTechnology/Nostreward" rel="noopener noreferrer">código</a>
-        </p>
-      </details>
-    </li>
-    <li>
-      <details>
-        <summary><strong>SovereignBunker</strong>: mi fork de Bunker46, un firmador remoto para llaves de Nostr.</summary>
-        <p>Un firmador remoto, o búnker, guarda tu llave de Nostr en un servidor que vos manejás y
-        firma cuando tus apps se lo piden, así que la llave nunca está dentro de una app.
-        SovereignBunker es mi fork de
-        <a href="https://github.com/dsbaars/bunker46" rel="noopener noreferrer">Bunker46</a>, de Djuri
-        Baars, y es el que uso. Lo mantengo cerca de la versión original, y mis arreglos los mando de
-        vuelta como pull requests. Además puede retener una solicitud y pedirme que la apruebe, en
-        vez de solo rechazarla.</p>
-        <p class="links">
-          <a href="https://github.com/SovereignTechnology/sovereignbunker" rel="noopener noreferrer">código</a>
-        </p>
-      </details>
-    </li>
-    <li>
-      <details>
-        <summary><strong>Parches para otros proyectos</strong>: arreglos para los proyectos sobre los que construyo.</summary>
-        <p>Cuando a algo sobre lo que construyo le falta una pieza o tiene un error, mando el parche
-        de vuelta. Últimamente han sido
-        <a href="https://github.com/rbitcoin-org/rbitcoin" rel="noopener noreferrer">rbitcoin</a> (un
-        nodo de Bitcoin escrito en Rust),
-        <a class="nowrap" href="https://github.com/joinmarket-ng/joinmarket-ng" rel="noopener noreferrer">JoinMarket-NG</a>,
-        <a href="https://github.com/lightningdevkit/ldk-server" rel="noopener noreferrer">LDK Server</a>,
-        <a href="https://github.com/bisq-network/bisq-musig" rel="noopener noreferrer">el protocolo MuSig de Bisq</a> y
-        <a class="nowrap" href="https://github.com/mmalmi/nostr-vpn" rel="noopener noreferrer">nostr-vpn</a>.</p>
-      </details>
-    </li>
-  </ul>
-
-  <h2 id="servidores-propios">Todo en mis propios servidores</h2>
-  <p>No me gusta depender de las grandes plataformas, así que alojo casi todo yo mismo.</p>
-  <details class="more">
-    <summary><span class="when-closed">Leer más</span><span class="when-open">Leer menos</span><span class="vh"> sobre mis propios servidores</span></summary>
-    <p>Eso incluye git, correo, contraseñas, notas, la VPN que conecta mis máquinas y el inicio de
-    sesión de todo eso. Cada servicio corre en su propia máquina virtual pequeña, en hardware que es
-    mío, y ningún tercero descifra el tráfico en el camino. Es bastante trabajo. También es la mejor
-    manera que conozco de aprender cómo funciona todo esto de verdad, y casi todo lo que hago para
-    clientes lo probé primero en mis propios equipos.</p>
-    <p>También tengo mi propio asistente de IA. Empezó sobre
-    <a href="https://openclaw.ai" rel="noopener noreferrer">OpenClaw</a> y ahora corre sobre
-    <a href="https://www.zeroclaw.com" rel="noopener noreferrer">ZeroClaw</a>, los dos agentes de código
-    abierto. Hace trabajo real para mí, no solo chatea. Para todo lo privado usa
-    <a href="https://maple.ai" rel="noopener noreferrer">Maple</a>, IA privada que corre sus modelos
-    dentro de enclaves de hardware seguros (TEE), así que ni Maple puede leer lo que le mando.
-    <a href="#trabajemos-juntos">Agentes así también los monto para clientes</a>.</p>
-  </details>
-
-  <h2 id="como-llegue-aqui">Cómo llegué aquí</h2>
-  <p>Empecé con las computadoras desde chiquito, sobre todo jugando.</p>
-  <details class="more">
-    <summary><span class="when-closed">Leer más</span><span class="when-open">Leer menos</span><span class="vh"> sobre cómo llegué aquí</span></summary>
-    <p>En la primaria, mi hermano y yo hacíamos videos y animaciones con Movie Maker. A los 11 ya
-    hacía sitios web con plantillas de Zoomshare, casi siempre metiéndoles mis juegos Flash
-    favoritos, y por esa época me metí en los juegos FPS competitivos y armé mi primera computadora.
-    A los 13, Santa me trajo una netbook. Le instalé Kali Linux, conseguí un adaptador inalámbrico
-    Alfa y aprendí por mi cuenta cómo funciona la seguridad del Wi-Fi. Por esa época también empecé a
-    escribir VB.NET y a armar pedazos de C++ de código abierto.</p>
-    <p>En la secundaria yo era al que todos le llevaban su computadora: la familia, amigos de la
-    iglesia, compañeros de clase y hasta algunos profesores. Después trabajé en TI en Health First.
-    Ahora dirijo Sovereign Technology desde El Salvador.</p>
-  </details>
-
-  <h2 id="trabajemos-juntos">Trabajemos juntos</h2>
-  <p>También hago trabajo para clientes: agentes de IA con OpenClaw, servidores Linux e
-  infraestructura autoalojada, IA privada en tu propio hardware, pagos con Bitcoin y Lightning, y
-  sitios web. En persona en El Salvador, a distancia en cualquier lugar.</p>
-  <details class="services">
-    <summary>Todo lo que hago</summary>
-    <ul class="small">
-      <li><strong>Agentes de IA con OpenClaw</strong>: monto agentes OpenClaw que hacen trabajo real
-      para tu equipo, conectados a las apps de chat y las herramientas que ya usás. Los datos
-      privados se quedan en modelos privados (Maple, o tu propio hardware), y después mantengo los
-      agentes funcionando.</li>
-      <li><strong>IA privada</strong>: una caja de IA local para oficinas cuyos datos no pueden salir
-      del edificio, como bufetes, clínicas y finanzas, o modelos abiertos alojados para vos.</li>
-      <li><strong>Servidores y autoalojamiento</strong>: servidores Linux y VPS donde vos tenés el
-      root; correo, sincronización de archivos, contraseñas y VPN; migrar de Google y iCloud a
-      Nextcloud e Immich; respaldos que de verdad se prueban.</li>
-      <li><strong>Bitcoin y Lightning</strong>: nodos, Lightning, cobros y punto de venta con BTCPay
-      Server para negocios, almacenamiento en frío, planes de herencia con multifirma y respaldos
-      de nodos Lightning.</li>
-      <li><strong>Seguridad</strong>: pruebas de seguridad de aplicaciones web y APIs, revisiones de
-      seguridad y endurecimiento, y teléfonos con GrapheneOS.</li>
-      <li><strong>Redes y casas inteligentes</strong>: Wi-Fi y cableado, firewalls y filtrado de DNS,
-      Home Assistant y cámaras privadas que graban localmente.</li>
-      <li><strong>Sistemas para empresas</strong>: ERPNext con facturación electrónica de El Salvador
-      (DTE;
-      <a href="https://github.com/SovereignTechnology/sv_dte_erpnext" rel="noopener noreferrer">código</a>),
-      GLPI para el inventario de equipos y Nextcloud para trabajar en equipo.</li>
-      <li><strong>Sitios web y software</strong>: sitios y apps de código abierto donde el código, el
-      contenido y el hosting son tuyos, con planes de mantenimiento después; software a la medida en
-      Python, JavaScript, Go y Rust; analítica y publicidad que respetan la privacidad.</li>
-      <li><strong>Soporte de TI</strong>: estaciones de trabajo Linux administradas, ayuda remota y en
-      sitio, configuración e imagen de dispositivos, consejos de hardware, un plan de "CTO de la
-      familia" para todo el hogar y talleres de autoalojamiento y custodia de Bitcoin.</li>
-    </ul>
-  </details>
-  <details class="sites">
-    <summary>Sitios que hice</summary>
-    <p>Dos sitios que hice yo:
-    <a href="https://whatarush.org" rel="noopener noreferrer">What A Rush</a> (terapia asistida con
-    caballos;
-    <a href="https://github.com/SovereignTechnology/whatarush.org" rel="noopener noreferrer">código</a>)
-    y <a href="https://renaissance.rodeo" rel="noopener noreferrer">Renaissance Rodeo</a>
-    (<a href="https://github.com/SovereignTechnology/renaissance-rodeo" rel="noopener noreferrer">código</a>),
-    donde también monté el sistema de boletos, cobrando en Bitcoin con BTCPay Server, con mis propias
-    correcciones al plugin de pagos
-    (<a href="https://github.com/SovereignTechnology/pretix-bitpay" rel="noopener noreferrer">código</a>).
-    También me encargo del sitio del
-    <a href="https://bitcoinfarmersmarket.org" rel="noopener noreferrer">Bitcoin Farmers Market</a>,
-    un mercado en la costa de Surf City donde se prefiere Bitcoin
-    (<a href="https://github.com/SovereignTechnology/bitcoinfarmersmarket.org" rel="noopener noreferrer">código</a>).</p>
-  </details>
-  <p>Si tenés algo en mente, escribime a
-  <a href="mailto:services@sovtech.pro">services@sovtech.pro</a>.</p>
-
+      <section class="screen" id="cam" aria-label="Cam">
+        <div class="in"><div class="fit">
+          <p class="eyebrow rise"><b>04</b> Cam</p>
+          <div class="me">
+            <img class="rise" src="/cam-engraving.png" width="720" height="720" loading="lazy" alt="Un retrato de Cam sonriendo, al estilo de un grabado">
+            <div>
+              <h2 class="rise">Cam</h2>
+              <p class="role mono rise">Revisiones de seguridad · Operador de IA · El Salvador</p>
+              <p class="rise">Crecí en Florida y ahora vivo en El Salvador con mi familia. Tenía 13 años cuando le puse Kali Linux a una netbook y aprendí por mi cuenta cómo funciona la seguridad del <span class="nowrap">Wi-Fi</span>.</p>
+              <p class="rise">Hoy reviso la seguridad de negocios pequeños, hago software de código abierto, sobre todo en Nostr y Bitcoin, y corro mis propios servidores en vez de alquilar los de alguien más. Cuando me contratás, hablás conmigo.</p>
+              <p class="actions rise"><a class="button" href="/es/seguridad/#pedir">Pedí tu revisión</a> <span>o escribime a <a class="nowrap" href="mailto:services@sovtech.pro">services@sovtech.pro</a></span></p>
+            </div>
+          </div>
+          <div class="end mono rise"><span>Sovereign Technology S.A.S. de C.V., El Salvador</span> <span><a href="https://github.com/SovereignTechnology" rel="noopener noreferrer">GitHub</a> <a href="https://ditto.pub/npub1s0vtechh66tx7vrwdud8zfyheu9zca7swwfrzd4qu2a4f93mxs6qvn9adx" rel="noopener noreferrer">Nostr</a> <a href="https://git.sovtech.pro" rel="noopener noreferrer">Git</a> <a href="mailto:services@sovtech.pro">Correo</a></span></div>
+        </div></div>
+      </section>
+    </div></div>
+  </div>
 </main>
 
-<footer>
-  <p>
-    <a href="https://github.com/SovereignTechnology" rel="noopener noreferrer">GitHub</a> ·
-    <a href="https://ditto.pub/npub1s0vtechh66tx7vrwdud8zfyheu9zca7swwfrzd4qu2a4f93mxs6qvn9adx" rel="noopener noreferrer">Nostr</a>
-    (SovereignTechnology@sovtech.pro) ·
-    <a href="https://git.sovtech.pro" rel="noopener noreferrer">git.sovtech.pro</a> ·
-    <a href="mailto:services@sovtech.pro">Correo</a>
-  </p>
-  <p>Sovereign Technology S.A.S. de C.V., El Salvador. Antes sovIT.xyz.<br>
-  Actualizado en diciembre de 2026.</p>
-</footer>
+<nav class="rail" aria-label="Pantallas"><a class="mono" href="/es/">Inicio</a><a class="mono" href="#revisiones">01 Revisiones</a><a class="mono" href="#arreglos">02 Arreglos</a><a class="mono" href="#proyectos">03 Proyectos</a><a class="mono" href="#cam">04 Cam</a></nav>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menú">
+  <div>
+    <button class="shut" type="button">Cerrar ✕</button>
+    <nav>
+      <a href="#revisiones"><span aria-hidden="true">01</span>Revisiones</a>
+      <a href="#arreglos"><span aria-hidden="true">02</span>Arreglos</a>
+      <a href="#proyectos"><span aria-hidden="true">03</span>Proyectos</a>
+      <a href="#cam"><span aria-hidden="true">04</span>Cam</a>
+      <a href="/es/seguridad/"><span aria-hidden="true">05</span>Precios y cómo funciona</a>
+      <a href="/es/seguridad/#pedir"><span aria-hidden="true">06</span>Pedí tu revisión</a>
+    </nav>
+    <div class="end mono"><span>Sovereign Technology S.A.S. de C.V., El Salvador</span> <span class="lang"><a href="/?lang=en" hreflang="en" lang="en" aria-label="English">EN</a> · <span aria-current="page">ES</span></span></div>
+  </div>
+</div>
 </body>
 </html>

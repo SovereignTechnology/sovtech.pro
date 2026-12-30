@@ -1,20 +1,40 @@
-# Workers static assets headers. The site is plain HTML + CSS with no scripts and no
-# third-party requests, so the CSP allows only same-origin styles and images.
+# Workers static assets headers. Nothing on the site comes from anywhere else, so the CSP allows
+# only this site's own styles, fonts and images. Scripts and films: the two home pages alone.
 # HTML and CSS keep the default `public, max-age=0, must-revalidate`, so a redeploy shows at once.
 # "/" is answered by the Worker, which this file does not reach: keep the block below in step with
 # SECURITY_HEADERS in src/index.js.
 /*
   Strict-Transport-Security: max-age=63072000; includeSubDomains
-  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
+
+# The two pages with the contact form may post it, to this site only. "!" drops the policy set above;
+# without it Cloudflare would join both. Keep in step with FORM_PAGES in src/index.js.
+/security/
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+/es/seguridad/
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+
+# The Spanish home page: its script and films. ("/" is the Worker's.) In step with FILM_PAGES.
+/es/
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; script-src 'self'; media-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 
 # Images change rarely: let browsers and the edge keep them for a day.
 /logo/*
   Cache-Control: public, max-age=86400
 /cam.jpg
   Cache-Control: public, max-age=86400
+/cam-engraving.png
+  Cache-Control: public, max-age=86400
+/film/*
+  Cache-Control: public, max-age=86400
+/fonts/*
+  Cache-Control: public, max-age=2592000
 /og.jpg
   Cache-Control: public, max-age=86400
 /share.jpg

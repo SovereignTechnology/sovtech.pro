@@ -1,3 +1,11 @@
-# The old service catalog and its anchors live on as the "Work with me" section.
-/services /#work-with-me  301
-/services/* /#work-with-me  301
+# The old service catalog and its anchors live on as "Work with me", on the work page.
+/services /work/#work-with-me  301
+/services/* /work/#work-with-me  301
+# The security page, by the names people are likely to type.
+/seguridad /es/seguridad/  301
+/es/security /es/seguridad/  301
+# The work page, by the names people are likely to type.
+/trabajo /es/trabajo/  301
+/es/work /es/trabajo/  301
+/projects /work/  301
+/es/proyectos /es/trabajo/  301

@@ -1,248 +1,155 @@
-:root {
-  --bg: #fbfaf7;
-  /* public/logo/sovereign-technology.svg is filled with this --text; change both together */
-  --text: #1c1b19;
-  --muted: #5f5b54;
-  --rule: #e4e0d8;
-  /* 5.2:1 on --bg; plain #F7931A is too light to read as text on a light page */
-  --link: #a8510a;
-  --link-hover: #7a3a05;
-}
+/* Every page: colours, type, the top bar, and the plain reading pages (security, work, 404, thank-you).
+   The two home pages add /shell.css. Fonts are open-licensed (OFL, licences beside them) and served
+   from here: nothing on this site is loaded from anywhere else. */
+@font-face { font-family: Newsreader; src: url(/fonts/newsreader.woff2) format("woff2"); font-weight: 300 500; font-display: swap; }
+@font-face { font-family: Newsreader; src: url(/fonts/newsreader-italic.woff2) format("woff2"); font-weight: 300 500; font-style: italic; font-display: swap; }
+@font-face { font-family: "Libre Franklin"; src: url(/fonts/libre-franklin.woff2) format("woff2"); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: "Space Mono"; src: url(/fonts/space-mono.woff2) format("woff2"); font-display: swap; }
+@view-transition { navigation: auto; }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #141311;
-    /* and public/logo/sovereign-technology-dark.svg with this one */
-    --text: #e8e5df;
-    --muted: #a39e95;
-    --rule: #2c2a26;
-    --link: #f7931a;
-    --link-hover: #ffb054;
-  }
+:root {
+  color-scheme: dark;
+  --night: #060f19;
+  --panel: #0a1a28;
+  --rule: #1b3141;
+  /* public/logo/sovereign-technology-dark.svg is filled with nearly this --text */
+  --text: #f1ece0;
+  --cream: #f4efe3;
+  --muted: #a8bcc8;   /* 9.7:1 on --night */
+  --faint: #7d94a3;   /* 6:1 */
+  --accent: #8ce6cd;
+  --teal-deep: #4fc3a5;
+  --amber: #f0a04b;
+  --serif: Newsreader, Georgia, "Times New Roman", serif;
+  --sans: "Libre Franklin", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --mono: "Space Mono", ui-monospace, Menlo, Consolas, monospace;
+  --side: clamp(1.25rem, 4.2vw, 3rem);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--night); }
+body { margin: 0; background: var(--night); color: var(--text); font: 1.0625rem/1.65 var(--sans); overflow-wrap: break-word; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--teal-deep); color: var(--night); }
 
-html { -webkit-text-size-adjust: 100%; }
-
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  overflow-wrap: break-word;
-}
-
-.masthead, main, footer {
-  max-width: 38rem;
-  margin: 0 auto;
-  padding: 0 1rem;
-}
-
+/* ---- the top bar ---- */
 .masthead {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1rem;
-  padding-top: 1.5rem;
+  position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: .4rem 1.8rem;
+  min-height: 3.6rem; padding: .6rem var(--side); border-bottom: 1px solid var(--rule);
+  background: rgb(6 15 25 / .78); backdrop-filter: blur(14px);
 }
+.brand { display: block; flex: none; margin-right: auto; }
+.brand img { display: block; width: auto; height: 1.3rem; }
+.mono, .lang, .sections, .eyebrow, .status, .menu-open, .shut { font-family: var(--mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
+.lang, .sections { margin: 0; color: var(--faint); }
+.lang a, .sections a { color: var(--muted); text-decoration: none; }
+.lang a:hover, .sections a:hover { color: var(--accent); }
+.lang [aria-current] { color: var(--text); }
+.sections a + a { margin-left: 1.6rem; }
+.menu-open, .shut { padding: .5rem 0; border: 0; background: none; color: var(--text); cursor: pointer; }
+.menu-open::after { content: ""; display: inline-block; width: 1.25rem; height: .5rem; margin-left: .7rem; border: solid var(--accent); border-width: 2px 0; vertical-align: -.02rem; }
+.menu-open:hover, .shut:hover { color: var(--accent); }
+.shut { padding: .5rem .9rem; border: 1px solid var(--rule); }
 
-.brand {
-  flex: none;
-  display: block;
-}
-
-.brand img {
-  display: block;
-  width: auto;
-  height: 1.375rem;
-}
-
-.lang {
-  margin: 0;
-  color: var(--muted);
-  font-size: 0.875rem;
-}
-
-.intro {
-  display: flex;
-  align-items: center;
-  gap: 1.25rem;
-  margin: 2.5rem 0 1.75rem;
-}
-
-.intro img {
-  flex: none;
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
-}
-
-h1 {
-  margin: 0;
-  font-size: 1.75rem;
-  line-height: 1.2;
-}
-
-.tagline {
-  margin: 0.25rem 0 0;
-  color: var(--muted);
-}
-
-h2 {
-  margin: 3rem 0 0.75rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--rule);
-  font-size: 1.125rem;
-}
-
-h3 {
-  margin: 1.75rem 0 0.35rem;
-  font-size: 1.0625rem;
-}
-
-.status {
-  margin-left: 0.4rem;
-  color: var(--muted);
-  font-size: 0.8125rem;
-  font-weight: normal;
-  white-space: nowrap;
-}
-
+/* ---- reading pages ---- */
+main { max-width: 43rem; margin: 0 auto; padding: 0 1.25rem; }
+h1, h2, h3 { text-wrap: balance; }
+h1 { margin: 0; font: 300 clamp(2.4rem, 7vw, 3.6rem)/1.1 var(--serif); letter-spacing: -.012em; }
+h1 em, h2 em { color: var(--accent); }
+h2 { margin: 3.4rem 0 1rem; padding-top: 1.9rem; border-top: 1px solid var(--rule); font: 300 1.9rem/1.2 var(--serif); }
+h3 { margin: 2rem 0 .35rem; font: 400 1.35rem/1.3 var(--serif); }
 p { margin: 0 0 1rem; }
+a { color: var(--accent); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--cream); }
+.notfound { margin: 5rem 0 1.2rem; }
+.nowrap { white-space: nowrap; }
 
-.links {
-  color: var(--muted);
-  font-size: 0.9375rem;
+.hero { margin: clamp(3rem, 9vh, 5.5rem) 0 0; }
+.eyebrow { margin: 0 0 1.1rem; color: var(--accent); }
+.lead { margin: 1.3rem 0 1.7rem; color: var(--muted); font: 400 1.3rem/1.5 var(--serif); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.5rem; }
+.fine { color: var(--muted); font-size: .9375rem; }
+.button {
+  display: inline-block; padding: .75rem 1.4rem; border: 1px solid var(--accent); border-radius: 0; background: var(--accent); color: var(--night);
+  font: .78rem/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; text-decoration: none; cursor: pointer;
 }
+.button:hover { background: transparent; color: var(--accent); }
 
+.intro { display: flex; align-items: center; gap: 1.4rem; margin: 3rem 0 1.75rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
+.intro img { flex: none; width: 96px; height: 96px; }
+.intro h2 { margin: 0; padding: 0; border: 0; font-size: 2rem; }
+.tagline { margin: .3rem 0 0; color: var(--muted); }
+.status { margin-left: .6rem; color: var(--amber); font-size: .66rem; white-space: nowrap; vertical-align: .15em; }
+.links { color: var(--faint); font-size: .9375rem; }
 .small { padding-left: 1.1rem; }
-.small li { margin-bottom: 0.75rem; }
+.small li { margin-bottom: .75rem; }
+.small li::marker { color: var(--accent); }
+strong, b { font-weight: 600; }
+.price { font: 300 1.7rem/1.35 var(--serif); }
+.price strong { color: var(--accent); font-weight: 300; }
 
-a {
-  color: var(--link);
-  text-underline-offset: 0.15em;
-}
+/* The three ways to do it. */
+.tiers { margin: 1.5rem 0 1.2rem; padding: 0; list-style: none; }
+.tiers li { margin: 0; padding: 1.2rem 0 1.25rem; border-top: 2px solid var(--c); }
+.tiers li:nth-child(1) { --c: var(--amber); } .tiers li:nth-child(2) { --c: var(--accent); } .tiers li:nth-child(3) { --c: var(--cream); }
+.tiers b { display: block; margin-bottom: .35rem; font: 400 1.45rem/1.3 var(--serif); }
+.tiers span { display: block; margin-top: .5rem; color: var(--muted); font-size: .95rem; }
 
-a:hover { color: var(--link-hover); }
-
-summary {
-  width: fit-content;
-  color: var(--link);
-  cursor: pointer;
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
-}
-
-summary:hover { color: var(--link-hover); }
-
+summary { width: fit-content; color: var(--accent); cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+summary:hover { color: var(--cream); }
 details { margin-bottom: 1rem; }
-details[open] summary { margin-bottom: 0.75rem; }
+details[open] summary { margin-bottom: .75rem; }
 
-/* Folded text. Each entry shows one line and keeps the rest in a <details>, so the page reads as a
-   list of short entries. There is still no script, and find-in-page and search engines read what
-   is folded. */
-.more { margin: -0.7rem 0 0.3rem; }
-.more > summary {
-  padding: 0.4rem 0;
-  font-size: 0.9375rem;
-}
-.more > summary .when-open,
-.more[open] > summary .when-closed { display: none; }
+/* Folded text. Each entry shows one line and keeps the rest in a <details>, so the page reads as a list of
+   short entries. Find-in-page and search engines read what is folded. */
+.more { margin: -.7rem 0 .3rem; }
+.more > summary { padding: .4rem 0; font-size: .9375rem; }
+.more > summary .when-open, .more[open] > summary .when-closed { display: none; }
 .more[open] > summary .when-open { display: inline; }
-.more[open] > summary { margin-bottom: 0.35rem; }
-.more > :last-child { margin-bottom: 0.6rem; }
+.more[open] > summary { margin-bottom: .35rem; }
+.more > :last-child { margin-bottom: .6rem; }
 
-/* Read by screen readers, not shown: says what "Read more" is about. */
-.vh {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-  border: 0;
-}
+/* Read by screen readers, not shown. */
+.vh { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 
-/* "Smaller things": a row per item, the rest when the row is opened. The arrow is drawn here and
-   the text is padded past it, so a row that wraps onto two lines on a phone stays aligned. The
-   summary is a plain block (not flex or grid, which older Safari ignores on <summary>). */
-.fold {
-  margin: 0 0 1rem;
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid var(--rule);
-}
+/* "Smaller things": a row per item. The arrow is drawn here and the text is padded past it, so a row that
+   wraps onto two lines stays aligned. The summary is a plain block (older Safari ignores flex on it). */
+.fold { margin: 0 0 1rem; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
 .fold > li { border-bottom: 1px solid var(--rule); }
 .fold details { margin: 0; }
-.fold summary {
-  display: block;
-  position: relative;
-  width: auto;
-  padding: 0.6rem 0 0.6rem 1.1rem;
-  color: var(--text);
-  text-decoration: none;
-}
+.fold summary { display: block; position: relative; width: auto; padding: .7rem 0 .7rem 1.3rem; color: var(--text); text-decoration: none; }
 .fold summary::-webkit-details-marker { display: none; }
-.fold summary::before {
-  content: "";
-  position: absolute;
-  top: 1.2rem;
-  left: 0.05rem;
-  width: 0.45rem;
-  height: 0.45rem;
-  border: solid var(--link);
-  border-width: 0 2px 2px 0;
-  transform: rotate(-45deg);
-}
-.fold details[open] > summary::before {
-  top: 1.05rem;
-  left: 0.15rem;
-  transform: rotate(45deg);
-}
-.fold summary:hover { color: var(--link-hover); }
+.fold summary::before { content: ""; position: absolute; top: 1.3rem; left: .05rem; width: .45rem; height: .45rem; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(-45deg); }
+.fold details[open] > summary::before { top: 1.15rem; left: .15rem; transform: rotate(45deg); }
+.fold summary:hover { color: var(--accent); }
 .fold details[open] > summary { margin-bottom: 0; }
-.fold details > p { margin: 0 0 0.6rem 1.1rem; }
-.fold details > p:last-child { margin-bottom: 0.9rem; }
+.fold details > p { margin: 0 0 .6rem 1.3rem; }
+.fold details > p:last-child { margin-bottom: .9rem; }
 
-/* "Work with me": two folded lists, one under the other. */
-.services, .sites { margin-bottom: 0.25rem; }
-.services > summary, .sites > summary { padding: 0.4rem 0; }
-.sites { margin-bottom: 0.75rem; }
+.services, .sites { margin-bottom: .25rem; }
+.services > summary, .sites > summary { padding: .4rem 0; }
+.sites { margin-bottom: .75rem; }
 
-a:focus-visible, summary:focus-visible {
-  outline: 2px solid var(--link);
-  outline-offset: 2px;
-  border-radius: 2px;
-}
+.faq { margin: 0; }
+.faq dt { font: 400 1.25rem/1.4 var(--serif); }
+.faq dd { margin: .2rem 0 1.3rem; color: var(--muted); }
 
-footer {
-  margin-top: 3.5rem;
-  padding-top: 1.5rem;
-  padding-bottom: 3rem;
-  border-top: 1px solid var(--rule);
-  color: var(--muted);
-  font-size: 0.875rem;
-}
+/* The contact form. 16px text or more, or iPhones zoom in when a field is tapped. */
+.ask { display: grid; gap: .35rem; margin: 1.5rem 0 1rem; }
+.ask label { font-weight: 600; }
+.ask .optional { color: var(--muted); font-weight: normal; }
+.ask input, .ask select, .ask textarea { width: 100%; margin-bottom: .85rem; padding: .7rem .8rem; border: 1px solid var(--faint); border-radius: 0; background: var(--panel); color: var(--text); font: inherit; }
+.ask textarea { resize: vertical; }
+.ask .button { justify-self: start; }
 
-footer p { margin-bottom: 0.75rem; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-@media (max-width: 30rem) {
-  .masthead { padding-top: 1.25rem; }
-  .brand img { height: 1.25rem; }
-  .intro { margin-top: 2rem; }
+footer { max-width: 43rem; margin: 4rem auto 0; padding: 1.5rem 1.25rem 3rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .875rem; }
+footer p { margin-bottom: .75rem; }
+
+@media (max-width: 39.99rem) {
+  .sections { display: none; }
+  .js .shell .masthead .lang { display: none; } /* it is in the menu */
   .intro img { width: 72px; height: 72px; }
-  h2 { margin-top: 2.25rem; padding-top: 1.25rem; }
-  h3 { margin-top: 1.5rem; }
 }
-
 /* keeps the wordmark and the language switch on one row on the narrowest phones */
-@media (max-width: 22.5rem) {
-  .brand img { height: 1.125rem; }
-}
-
-.notfound { margin-top: 3.5rem; }
-.nowrap { white-space: nowrap; }
+@media (max-width: 22.5rem) { .brand img { height: 1.1rem; } .lang { font-size: .64rem; letter-spacing: .06em; } }
